@@ -5,8 +5,14 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 14:49:47 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 23:33:35 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Joint statement on transition to post-quantum cryptography</title>
 <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
@@ -180,12 +186,6 @@
 <link>https://www.anthropic.com/news/partnerships</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/partnerships</guid>
 <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to build capacity in this area over the next five years.</title>
-<link>https://www.anthropic.com/news/accenture-embedded-evaluation</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/accenture-embedded-evaluation</guid>
-<pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
