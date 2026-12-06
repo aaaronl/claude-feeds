@@ -374,6 +374,11 @@
       "date": "2026-10-27T00:00:00+00:00",
       "first_seen": "2026-10-27T21:32:43.357671+00:00",
       "title": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines."
+    },
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+      "date": "2026-12-04T00:00:00+00:00",
+      "first_seen": "2026-12-06T14:48:15.741416+00:00",
+      "title": "Measuring model capabilities for pacing the frontier"
     }
   },
   "claude-blog": {

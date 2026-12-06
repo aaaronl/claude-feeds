@@ -5,13 +5,19 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 04:38:41 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 14:48:16 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
 <item>
 <title>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Measuring model capabilities for pacing the frontier</title>
+<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Joint statement on transition to post-quantum cryptography</title>
@@ -179,12 +185,6 @@
 <title>Features</title>
 <link>https://www.anthropic.com/news/features</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/features</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Partnerships</title>
-<link>https://www.anthropic.com/news/partnerships</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/partnerships</guid>
 <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
