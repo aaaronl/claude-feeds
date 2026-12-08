@@ -5,7 +5,7 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 17:45:06 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:51:29 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
 <item>
 <title>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
