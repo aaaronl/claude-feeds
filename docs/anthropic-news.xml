@@ -5,8 +5,14 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 11:51:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 04:55:41 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
+<link>https://www.anthropic.com/news/risk-report-updates</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</title>
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -180,12 +186,6 @@
 <link>https://www.anthropic.com/news/announcements</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/announcements</guid>
 <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Features</title>
-<link>https://www.anthropic.com/news/features</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/features</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
