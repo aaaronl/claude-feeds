@@ -5,8 +5,14 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:44:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:22:38 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</title>
 <link>https://www.anthropic.com/news/risk-report-updates</link>
@@ -180,12 +186,6 @@
 <link>https://www.anthropic.com/news/claude-discovers-novel-enzyme-system</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/claude-discovers-novel-enzyme-system</guid>
 <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Announcements</title>
-<link>https://www.anthropic.com/news/announcements</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/announcements</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
