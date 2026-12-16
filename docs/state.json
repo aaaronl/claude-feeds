@@ -158,7 +158,7 @@
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
       "date": "2026-12-15T00:00:00+00:00",
       "first_seen": "2026-12-15T17:22:36.934706+00:00",
-      "title": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it."
+      "title": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia\u2019s war against Ukraine, and how we responded."
     },
     "https://www.anthropic.com/news/distillation-defenses": {
       "date": "2026-10-12T00:00:00+00:00",
@@ -289,6 +289,11 @@
       "date": "2026-10-15T00:00:00+00:00",
       "first_seen": "2026-10-20T20:57:57.885613+00:00",
       "title": "Policy"
+    },
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+      "date": "2026-12-15T00:00:00+00:00",
+      "first_seen": "2026-12-16T08:12:27.106551+00:00",
+      "title": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
     },
     "https://www.anthropic.com/news/position-open-weights-models": {
       "date": "2026-07-27T00:00:00+00:00",

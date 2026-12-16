@@ -5,12 +5,18 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 17:22:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:12:27 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
 <item>
-<title>How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.</title>
+<title>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</title>
 <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</title>
+<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
@@ -180,12 +186,6 @@
 <link>https://www.anthropic.com/news/barclays-scales-claude</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/barclays-scales-claude</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Science Claude discovers a novel enzyme system with CRISPR-like repeats</title>
-<link>https://www.anthropic.com/news/claude-discovers-novel-enzyme-system</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/claude-discovers-novel-enzyme-system</guid>
-<pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
