@@ -270,6 +270,11 @@
       "first_seen": "2026-09-17T20:40:24.038313+00:00",
       "title": "The Life Sciences Verification Program (LSVP) gives life science professionals access to Claude Mythos, Opus, and Sonnet models with a refined set of safeguards more permissive for biology-related work."
     },
+    "https://www.anthropic.com/news/model-hardware-standard-arm": {
+      "date": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T20:30:41.201286+00:00",
+      "title": "We\u2019re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+    },
     "https://www.anthropic.com/news/model-hardware-standard-research-preview": {
       "date": "2026-08-27T00:00:00+00:00",
       "first_seen": "2026-08-28T01:51:05.162816+00:00",

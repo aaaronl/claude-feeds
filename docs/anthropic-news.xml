@@ -5,8 +5,14 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:12:27 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:30:41 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</title>
 <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
@@ -180,12 +186,6 @@
 <link>https://www.anthropic.com/news/claude-frontier-academy</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/claude-frontier-academy</guid>
 <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.</title>
-<link>https://www.anthropic.com/news/barclays-scales-claude</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/barclays-scales-claude</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
