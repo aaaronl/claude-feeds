@@ -200,6 +200,11 @@
       "first_seen": "2026-06-13T00:50:24.757988+00:00",
       "title": "Expanding Project Glasswing"
     },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "date": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T02:55:10.769549+00:00",
+      "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+    },
     "https://www.anthropic.com/news/expanding-support-for-scientists": {
       "date": "2026-08-27T00:00:00+00:00",
       "first_seen": "2026-08-28T01:51:05.162816+00:00",
