@@ -5,7 +5,7 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:55:11 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:10:14 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
 <item>
 <title>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</title>
