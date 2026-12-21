@@ -5,8 +5,20 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:42:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:52:53 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>Sharing our current approach to aligning Claude</title>
+<link>https://www.anthropic.com/research/aligning-claude</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</title>
+<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</title>
 <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
@@ -174,18 +186,6 @@
 <link>https://www.anthropic.com/news/genesis-mission-commitment</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/genesis-mission-commitment</guid>
 <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Security</title>
-<link>https://www.anthropic.com/news/security</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/security</guid>
-<pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.</title>
-<link>https://www.anthropic.com/news/cyber-verification-program</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/cyber-verification-program</guid>
-<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

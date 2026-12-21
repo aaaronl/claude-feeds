@@ -385,6 +385,11 @@
       "first_seen": "2026-08-04T19:16:34.359812+00:00",
       "title": "Mariano-Florentino (Tino) Cu\u00e9llar to join Anthropic as Chief Global Affairs Officer"
     },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "date": "2026-12-21T00:00:00+00:00",
+      "first_seen": "2026-12-21T23:52:52.528532+00:00",
+      "title": "We\u2019ve updated Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude."
+    },
     "https://www.anthropic.com/news/ust-claude": {
       "date": "2026-07-09T00:00:00+00:00",
       "first_seen": "2026-07-10T01:44:57.415290+00:00",
@@ -394,6 +399,11 @@
       "date": "2026-08-25T00:00:00+00:00",
       "first_seen": "2026-08-25T18:21:11.437482+00:00",
       "title": "We\u2019re launching a $5 million grant program to fund independent research into how AI impacts users\u2019 wellbeing."
+    },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "date": "2026-12-21T00:00:00+00:00",
+      "first_seen": "2026-12-21T23:52:52.528532+00:00",
+      "title": "Sharing our current approach to aligning Claude"
     },
     "https://www.anthropic.com/research/early-progress-drug-development": {
       "date": "2026-10-27T00:00:00+00:00",
