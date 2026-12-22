@@ -5,8 +5,14 @@
 <link>https://www.anthropic.com/news</link>
 <description>Unofficial feed of posts from the Anthropic newsroom (anthropic.com/news).</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:40:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:05:45 +0000</lastBuildDate>
 <generator>github-actions-rss</generator>
+<item>
+<title>What we learned from holding a new frontier model back from capabilities research for 14 days.</title>
+<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</title>
 <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
@@ -17,12 +23,6 @@
 <title>Sharing our current approach to aligning Claude</title>
 <link>https://www.anthropic.com/research/aligning-claude</link>
 <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>What we learned from holding a new frontier model back from capabilities research for 14 days.</title>
-<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
